@@ -1,0 +1,23 @@
+# virtualenv
+.venv/
+venv/
+
+# generated data (35 MB of views); data_sample/ holds a 1 000-row slice of each file
+data/
+
+# scratch: notebook execution logs, page renders, probes
+logs/
+
+# python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# editors / os
+.vscode/
+.DS_Store
+*.swp
+
+# local PDF/DOCX intermediate
+*.aux
+*.log

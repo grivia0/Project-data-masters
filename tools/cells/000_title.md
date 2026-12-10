@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Student** | Naghi Humbat |
-| **Group** | ________________ |
+| **Group** | M1166i1 |
 | **Project** | No. 14 — Real estate portal |
 | **Notebook** | `project14.ipynb` |
 | **Data size** | `N = 1 000 000` rows in the main table (`views.csv`), see the cell below |

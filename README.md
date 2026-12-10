@@ -1,7 +1,7 @@
 # Project 14 — Real estate portal
 
 **Algorithms and Data Structures for Large Data — individual project**
-Student: Naghi Humbat · Group: ________________ · Notebook: `project14.ipynb`
+Student: Naghi Humbat · Group: M1166i1 · Notebook: `project14.ipynb`
 Code: <https://github.com/grivia0/Project-data-masters>
 
 A portal that stores flat and house listings, buyers, view events and deals, and performs search and price

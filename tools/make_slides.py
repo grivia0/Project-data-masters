@@ -105,7 +105,7 @@ def build(slides):
 SLIDES = [
     {"title": "Project 14 — Real estate portal",
      "sub": "Fourteen stages of algorithms on one data set, and the measurement that goes with each",
-     "lead": "Naghi Humbat · group ________ · Algorithms and Data Structures for Large Data\n"
+     "lead": "Naghi Humbat · group M1166i1 · Algorithms and Data Structures for Large Data\n"
              "1 000 000 view events · 50 000 listings · 100 000 buyers · 91 code cells · 87 measurements",
      "note": "project14.ipynb — Kernel → Restart & Run All"},
 

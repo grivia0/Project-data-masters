@@ -2,6 +2,7 @@
 
 **Algorithms and Data Structures for Large Data — individual project**
 Student: Naghi Humbat · Group: ________________ · Notebook: `project14.ipynb`
+Code: <https://github.com/grivia0/Project-data-masters>
 
 A portal that stores flat and house listings, buyers, view events and deals, and performs search and price
 analysis. Every stage of the syllabus is applied to the *same* domain and to the *same* data set, so the
